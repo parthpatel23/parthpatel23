@@ -117,9 +117,7 @@ Multi-channel scheduler: Gmail API (OAuth2) for email, Twilio for SMS & WhatsApp
 <p align="center">
   <a href="https://parthpatel23.github.io"><img src="https://img.shields.io/badge/Portfolio-D4FF3F?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
   <a href="https://github.com/parthpatel23"><img src="https://img.shields.io/badge/GitHub-0f0c29?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <!-- Uncomment & add your handle:
-  <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  -->
+  <a href="https://www.linkedin.com/in/parth-patel-21430b253/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <!-- ═══════════════════════  FOOTER  ═══════════════════════ -->
