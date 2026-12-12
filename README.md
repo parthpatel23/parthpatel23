@@ -21,7 +21,7 @@ const parth = {
   backend:      ["Node.js", "Express", "ASP.NET", "PHP"],
   databases:    ["MongoDB", "MySQL", "SQLite"],
   integrations: ["Twilio", "Gmail API (OAuth2)", "JWT Auth", "REST APIs"],
-  exploring:    ["AI Agents", "Reinforcement Learning", "Docker"],
+  exploring:    ["Docker"],
   strengths:    ["Problem-solving", "Fast learner", "Creative UI"],
 };
 ```
@@ -55,18 +55,6 @@ Email & SMS delivery, JWT/OAuth auth and a slick Angular dashboard.
 
 </td>
 <td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="26" /> [Code Review Env](https://github.com/parthpatel23/code-review-env)
-An OpenEnv RL environment that trains AI agents to hunt down bugs, security holes (SQLi, path traversal, JWT attacks) and bad practices.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/RL-OpenEnv-8b5cf6?style=flat-square" />
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Envelope%20with%20Arrow.png" width="26" /> [EchoDrop](https://github.com/parthpatel23/EchoDrop) — *the original*
 Multi-channel scheduler: Gmail API (OAuth2) for email, Twilio for SMS & WhatsApp, cron-based jobs with delivery logs.
