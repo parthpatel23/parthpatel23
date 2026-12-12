@@ -1,13 +1,13 @@
 <!-- ═══════════════════════  HEADER  ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6d28d9,100:06b6d4&height=230&section=header&text=Parth%20Patel&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Parth Patel" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=d4ff3f&height=200&section=header&text=Parth%20Patel&fontSize=70&fontColor=0f0f0f&fontAlignY=40&desc=Full-Stack%20Developer&descSize=22&descAlignY=62&animation=fadeIn" width="100%" alt="Parth Patel" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=820&height=50&lines=%3E+Building+full-stack+apps+with+Angular+%26+Node.js;%3E+Scheduling+messages+across+Email%2C+SMS+%26+WhatsApp;%3E+Turning+ideas+into+clean%2C+working+software" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=D4FF3F&center=true&vCenter=true&width=820&height=50&lines=%3E+Building+full-stack+apps+with+Angular+%26+Node.js;%3E+Scheduling+messages+across+Email%2C+SMS+%26+WhatsApp;%3E+Turning+ideas+into+clean%2C+working+software" alt="Typing intro" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:06b6d4&height=2&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1b1b,50:d4ff3f,100:1b1b1b&height=2&section=header" width="100%" />
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="34" /> `whoami`
 
@@ -26,7 +26,7 @@ const parth = {
 };
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:06b6d4&height=2&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1b1b,50:d4ff3f,100:1b1b1b&height=2&section=header" width="100%" />
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="34" /> Arsenal
 
@@ -36,7 +36,7 @@ const parth = {
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,docker,git,github,visualstudio,vscode&theme=dark" alt="Databases and tools" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:06b6d4&height=2&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1b1b,50:d4ff3f,100:1b1b1b&height=2&section=header" width="100%" />
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="34" /> Featured Builds
 
@@ -81,13 +81,13 @@ Multi-channel scheduler: Gmail API (OAuth2) for email, Twilio for SMS & WhatsApp
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:06b6d4&height=2&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1b1b,50:d4ff3f,100:1b1b1b&height=2&section=header" width="100%" />
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="34" /> Stats Lab
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parthpatel23&theme=tokyonight" alt="Stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=parthpatel23&theme=tokyonight" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parthpatel23&theme=dark" alt="Stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=parthpatel23&theme=dark" alt="Top languages" />
 </p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="34" /> Watch my contributions get eaten
@@ -104,11 +104,11 @@ Multi-channel scheduler: Gmail API (OAuth2) for email, Twilio for SMS & WhatsApp
 
 <p align="center">
   <a href="https://parthpatel23.github.io"><img src="https://img.shields.io/badge/Portfolio-D4FF3F?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
-  <a href="https://github.com/parthpatel23"><img src="https://img.shields.io/badge/GitHub-0f0c29?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/parthpatel23"><img src="https://img.shields.io/badge/GitHub-1b1b1b?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/parth-patel-21430b253/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <!-- ═══════════════════════  FOOTER  ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:6d28d9,100:0f0c29&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=d4ff3f&height=70&section=footer" width="100%" />
 </p>
