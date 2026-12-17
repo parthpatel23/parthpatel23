@@ -21,11 +21,9 @@
 
 - 🚀 &nbsp;Full-stack developer who loves taking ideas **all the way to production**
 - 🧩 &nbsp;I build with **Angular, React, Node.js, Express** and **ASP.NET**
-- 📬 &nbsp;Built **EchoDrop** — schedule messages across Email, SMS & WhatsApp
+- 📬 &nbsp;Built **EchoDrop** — schedule messages across Email, SMS, WhatsApp & Telegram
 - 🔌 &nbsp;Comfortable with integrations: **Twilio, Gmail API (OAuth2), JWT, REST**
-- 🎓 &nbsp;**BCA** — R. K. Desai College of Computer & Applied Sciences
 - 🌱 &nbsp;Currently exploring **Docker**
-- 📍 &nbsp;Vapi, Gujarat, India
 - 💬 &nbsp;Ask me about **Angular, Node.js APIs** and **messaging integrations**
 
 <br clear="right"/>
@@ -36,8 +34,6 @@
 ```ts
 const parth = {
   role:         "Full-Stack Developer",
-  education:    "Bachelor of Computer Applications (BCA)",
-  location:     "Vapi, Gujarat, India",
   languages:    ["TypeScript", "JavaScript", "Python", "C#", "Java", "C", "C++", "PHP"],
   frontend:     ["Angular", "React", "HTML", "SCSS"],
   backend:      ["Node.js", "Express", "ASP.NET", "PHP"],
